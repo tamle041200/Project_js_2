@@ -1,0 +1,31 @@
+input {
+  text-align: center;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px 30px;
+  font-size: 1rem;
+}
+.drop {
+  padding: 5px;
+  border-radius: 10px;
+  margin: 10px;
+  font-size: 1rem;
+}
+.showInfo {
+  font-weight: 800;
+  background-color: aqua;
+  font-size: 25px;
+  text-align: center;
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+button {
+  color: white;
+  border: 1px;
+  border-radius: 10px;
+  background-color: green;
+  padding: 10px;
+  font-size: 1rem;
+}
