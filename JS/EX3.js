@@ -1,3 +1,16 @@
+/**
+ * Đầu vào : nhập tên, tổng thu nhập, số người phụ thuộc
+ * Xử lý :
+ * Tạo biến fullName để nhập tên vào
+ * Tạo biến thuNhapNam để nhập vào
+ * Tạo biến phuThuoc để nhập vào
+ * Tạo biến chiuThue = thuNhapNam - 4000000 - phuThuoc * 1600000
+ * Tạo biến tienThue
+ * Xét điều kiện theo hình và theo lũy tiến để tính tienThue
+ * Đầu ra : in kết quả ra màn hình
+ *
+ */
+
 function thue() {
   let fullName = document.getElementById("fullName").value;
   let thuNhapNam = document.getElementById("thuNhapNam").value * 1;
