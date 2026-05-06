@@ -1,3 +1,18 @@
+/**
+ * Đầu vào : nhập điểm chuẩn, nhập điểm môn 1, môn 2, môn 3, lựa chọn đối tượng và khu vực
+ * xử lý :
+ * Tạo biến diemKhuVuc để lựa chọn
+ * Tạo biến diemDoiTuong để lựa chọn
+ * tạo biến mon1 để nhập vào
+ * tạo biến mon2 để nhập vào
+ * tạo biến mon3 để nhập vào
+ * tạo biến diemChuan để nhập vào
+ * xét điều kiện có 1 trong 3 môn không điểm thì trượt
+ * tạo biến tổng bằng rs_1= mon1 + mon2 + mon3 + diemKhuVuc + diemDoiTuong
+ * xét điều kiện nếu rs_1 >= diemChuan thì đậu ngược lại rớt
+ * Đầu ra : hiện kết quả ra màn hình
+ */
+
 function tuyenSinh() {
   let khuVuc = document.getElementById("khuVuc").value;
   let doiTuong = document.getElementById("doiTuong").value;
